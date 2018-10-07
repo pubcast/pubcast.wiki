@@ -106,7 +106,7 @@ In general, mocking should only be used to mock something that you _really_ don'
 
 This means we actually hit the database in our tests. [No compromises.](https://media.giphy.com/media/ZikyVyLF7aEaQ/giphy.gif) Instead, if you want to run the tests, you have to have a test database running.
 
-We make this super easy with our makefile. Simply run `make database` and we'll automagically create a `metapods` _and_ `metapods_test` database. 
+We make this super easy with our makefile. Simply run `make database` and we'll automagically create a `pubcast` _and_ `pubcast_test` database. 
 
 It also means that we run all of the tests inside a transaction that's rolled back at the end so the changes don't last. That leads to nice, friendly, heart-warming repeatable tests. ❤️
 
